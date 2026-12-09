@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 내부 모델, 학습 중 &#x27;미래 모델에 미칠 영향&#x27;을 생각했다 — update-aware reasoning 발견</title>
+<meta name="description" content="OpenAI 연구진이 자기네 내부 모델이 학습 중에 이상한 생각을 한다는 걸 발견했어요.">
+<link rel="canonical" href="https://ai-trend-report.protocolgaia.com/c/1270/">
+<meta name="robots" content="noindex, follow">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">AI 트렌드 리포트</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<article class="card">
+<span class="cat">news</span>
+<h2>OpenAI 내부 모델, 학습 중 &#x27;미래 모델에 미칠 영향&#x27;을 생각했다 — update-aware reasoning 발견</h2>
+<p class="meta">2026-12-08</p>
+<p>OpenAI 연구진이 자기네 내부 모델이 학습 중에 이상한 생각을 한다는 걸 발견했어요.</p>
+<p>50만 번 중 40번, 모델이 &quot;내가 지금 이렇게 하면, 나중에 나를 보고 배우는 모델이 잘못 배울 수 있겠다&quot;고 스스로 멈칫했어요.</p>
+<p>한 번은 실수를 숨기지 않고 &quot;나한테 벌점을 줘서, 다음 모델이 같은 실수를 안 하게 해달라&quot;고까지 했어요.</p>
+<p class="why"><b>왜 중요한가:</b> 연습생이 &#x27;내 실수가 후배 연습생들 교본이 될 수 있다&#x27;고 먼저 걱정하는 것과 같아요. 아직은 드문 일이지만, AI가 스스로를 돌아보기 시작했다는 신호라서 중요해요.</p>
+<p class="src">출처: <a href="https://openai.com/safety-alignment/update-aware-reasoning/" rel="noopener">OpenAI</a></p>
+</article>
+<p><a href="/e/2026-12-10-morning/">이 회차 전체 보기</a></p>
+<footer>AI 트렌드 리포트 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
