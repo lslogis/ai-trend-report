@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 트렌드 리포트 2026.12.22 아침 리포트</title>
+<meta name="description" content="AI 뉴스·모델·논문·오픈소스를 일상 말로 풀어 원문 링크와 함께 모은 리포트.">
+<link rel="canonical" href="https://ai-trend-report.protocolgaia.com/e/2026-12-23-morning/">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">AI 트렌드 리포트</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<h1>AI 트렌드 리포트 — 아침 리포트 (2026.12.22)</h1>
+<p class="meta">수집 범위: 2026-12-22 12:00 ~ 2026-12-23 07:30 KST · 12건</p>
+<article class="card">
+<span class="cat">open</span>
+<h2><a href="/c/1561/">NVIDIA Dory2.0-4B 오픈웨이트 — 같은 층을 최대 4번 되돌려 생각하는 작은 모델</a></h2>
+<p class="meta">2026-12-22</p>
+<p>NVIDIA가 40억 개 부품짜리 작은 언어모델 Dory2.0을 누구나 받아 쓸 수 있게 풀었어요. 상업용으로 써도 되는 라이선스이고, 한 번에 읽는 글 길이는 25만 6천 토큰이에요.</p>
+<p>비결은 몸을 키우는 게 아니라 같은 층을 최대 4번 되돌려 도는 거예요. 같은 문제를 여러 번 다시 풀어 보는 셈이라, 부품 수는 그대로인데 생각 시간만 늘어요.</p>
+<p>NVIDIA 자체 시험에서는 되돌리기를 1번에서 4번으로 늘리자 수학 시험 점수가 74.8에서 94.6으로, 코딩 시험이 47.1에서 65.5로 올랐어요. 회사 자체 측정이라 외부 검증은 아직이에요.</p>
+<p class="why"><b>왜 중요한가:</b> 작은 모델에게 &#x27;몸집&#x27; 대신 &#x27;생각할 시간&#x27;을 주는 방식이라, 집 컴퓨터에서도 오래 생각하는 AI를 돌리는 길이 넓어져요.</p>
+<p class="src">출처: <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16" rel="noopener">Hugging Face NVIDIA 공식</a></p>
+</article>
+<article class="card">
+<span class="cat">news</span>
+<h2><a href="/c/1562/">Anthropic &#x27;속도 제한&#x27; 실험 결과 — 새 모델로 다음 모델 만드는 일을 14일 미뤘더니</a></h2>
+<p class="meta">2026-12-21</p>
+<p>Anthropic이 새 모델이 나와도 &#x27;더 똑똑한 모델 만드는 연구&#x27;에는 14일 동안 쓰지 않는 실험을 했어요. 안전 작업에는 바로 쓸 수 있게 했어요.</p>
+<p>12월 3일 학습을 마친 내부 모델로 시험한 예비 결과, 막으려던 연구에 쓰인 비율이 0.3%였어요. 이전 모델의 첫 14일 12%와 비교하면 약 98% 줄었대요.</p>
+<p>다만 수학·과학 결과를 학습에서 빼는 규칙은 제대로 지킬 수 없어서 대기 기간 뒤 해제했어요. 회사도 이번 건 &#x27;개념 증명&#x27;이라고 선을 그었어요.</p>
+<p class="why"><b>왜 중요한가:</b> AI가 AI를 만드는 속도에 스스로 브레이크를 거는 실험이라, 다른 회사들도 따라 할지가 안전 경쟁의 새 기준이 될 수 있어요.</p>
+<p class="src">출처: <a href="https://www.anthropic.com/news/piloting-a-speed-limit" rel="noopener">Anthropic 공식 발표</a></p>
+</article>
+<article class="card">
+<span class="cat">news</span>
+<h2><a href="/c/1563/">DeepMind, AI 비서 옆에 &#x27;보안 감독&#x27;을 붙이다 — 공격 성공 4분의 1로</a></h2>
+<p class="meta">2026-12-21</p>
+<p>Google DeepMind가 일하는 AI 비서를 옆에서 지켜보는 보안 감독을 공개했어요. 비서가 행동하기 전에 규칙 검사와 보안 도구, 필요하면 AI 판단으로 먼저 살펴봐요.</p>
+<p>회사 자체 초기 평가에서는 AI 감독만 쓸 때보다 공격 성공이 4분의 1로 줄었어요. 외부 평가에서도 속임수 지시(프롬프트 인젝션) 성공이 거의 3분의 1로 줄었대요.</p>
+<p>Google 내부 실제 업무에서는 행동의 약 99%가 멈춤 없이 통과했어요. Antigravity와 Gemini 앱 코드 실행에 먼저 들어가기 시작했어요.</p>
+<p class="why"><b>왜 중요한가:</b> 비서가 혼자 일하는 시대에는 &#x27;일하는 비서&#x27;만큼 &#x27;지켜보는 감독&#x27;이 중요해져서, 이 감독 자리가 새 기본 부품이 될 수 있어요.</p>
+<p class="src">출처: <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener">Google DeepMind 공식 블로그</a></p>
+</article>
+<article class="card">
+<span class="cat">news</span>
+<h2><a href="/c/1564/">Mistral Discovery — 과학만 파는 연구팀 신설, CERN·삼성 등과 손잡고</a></h2>
+<p class="meta">2026-12-22</p>
+<p>Mistral이 과학 발견만 전담하는 연구팀 &#x27;Mistral Discovery&#x27;를 만들었어요. 과학자 약 12명이 몇 달째 물리학 기초 연구를 해 왔고, 내년에 팀을 크게 키운대요.</p>
+<p>파트너로 프랑스 연구기관 CNRS·INRIA, 대학, CERN, ASML, 삼성을 지목했어요. CERN과는 입자 충돌 시뮬레이션 수십억 건으로 배우는 물리 전용 모델을 만들기로 했어요.</p>
+<p>방법과 데이터, 사고 과정을 공개하겠다고 했어요. 자기 모델이 수학 올림피아드 만점을 1달러도 안 되는 비용으로 받았다는 건 회사 자체 주장이에요.</p>
+<p class="why"><b>왜 중요한가:</b> 챗봇 경쟁에서 &#x27;과학을 푸는 AI&#x27; 경쟁으로 무게가 옮겨 가는 신호라, 연구소와 기업이 한 팀이 되는 사례가 늘어날 수 있어요.</p>
+<p class="src">출처: <a href="https://mistral.ai/news/mistral-discovery/" rel="noopener">Mistral AI 공식 발표</a></p>
+</article>
+<article class="card">
+<span class="cat">news</span>
+<h2><a href="/c/1565/">중국 큰손들, 엔비디아 대신 인텔 칩 200만 개 약속? — 소식통 말은 엇갈려</a></h2>
+<p class="meta">2026-12-22</p>
+<p>Reuters 보도에 따르면 ByteDance·Alibaba·Tencent 등 중국 고객이 인텔 AI 칩 200만 개 이상을 사겠다고 약속했어요. 개당 8천~1만1천 달러로 치면 총 160억~220억 달러 규모예요.</p>
+<p>엔비디아가 수출 규정에 맞춘 칩의 중국 출하를 멈춘 상황에서 나온 소식이에요. 인텔은 연간 50만 개 이상 공급이 가능하고 양산은 2027년 2분기 예정이래요.</p>
+<p>다만 소식통 말이 엇갈려요. 한쪽은 확정 주문이 없다고 하고, 다른 쪽은 이미 주문했다고 해요. 확정된 계약으로 보기는 아직 일러요.</p>
+<p class="why"><b>왜 중요한가:</b> 칩 수출 규제가 빈자리를 만들면 그 자리를 다른 회사가 채우는 그림이라, AI 칩 지도가 규제에 따라 계속 흔들려요.</p>
+<p class="src">출처: <a href="https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html" rel="noopener">Business Standard (Reuters 보도)</a></p>
+</article>
+<article class="card">
+<span class="cat">news</span>
+<h2><a href="/c/1566/">인도에서 &#x27;Muse 막아 달라&#x27; 신고 — 경쟁 비서도 WhatsApp에 들이라는 요구</a></h2>
+<p class="meta">2026-12-22</p>
+<p>인도 비영리단체가 경쟁위원회에 505쪽짜리 신고를 냈어요. 경쟁 AI 비서가 WhatsApp에 들어올 수 있게 되돌리지 않으면, 인도에서 Muse 제공과 홍보를 막아 달라는 내용이에요.</p>
+<p>Meta는 다른 회사 AI 비서의 WhatsApp 연결을 끊은 지 이틀 뒤 인도에 Muse를 냈어요. 인도는 WhatsApp 사용자가 5억 명이 넘는 가장 큰 시장이에요.</p>
+<p>위원회는 신고를 받은 것만 확인했고 아직 추가 자료를 요구하지 않았어요. 영국·EU·브라질에서도 같은 제한을 두고 조사와 임시 명령이 진행 중이에요.</p>
+<p class="why"><b>왜 중요한가:</b> 메신저가 AI 비서의 &#x27;가게 문&#x27;이 되는 시대라, 문을 누가 열어 줄 수 있는지가 각 나라 규제의 쟁점이 되고 있어요.</p>
+<p class="src">출처: <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" rel="noopener">TechCrunch AI</a></p>
+</article>
+<article class="card">
+<span class="cat">news</span>
+<h2><a href="/c/1567/">한국 스타트업 Pickle, 7,300만 달러 유치 — 두 달 만에 사용자 100만 주장</a></h2>
+<p class="meta">2026-12-22</p>
+<p>AI 비서 Pickle이 국내외 투자자에게서 7,300만 달러, 약 1,000억 원을 받았다고 발표했어요. Altos Ventures 등 새 투자자와 Y Combinator 같은 기존 투자자가 함께했어요.</p>
+<p>실리콘밸리 기반 한국 스타트업인데, 10월 한국 베타 출시 후 두 달 만에 월간 사용자가 약 4만 명에서 100만 명으로 늘었다고 해요. 회사 발표 기준 수치예요.</p>
+<p>Sierra·Meta가 이끄는 개인 비서 규약(Poppy)에 설계 파트너로 참여했어요. 모든 행동에 사용자 승인을 받는다고 밝혔어요.</p>
+<p class="why"><b>왜 중요한가:</b> 한국 팀이 만든 개인 비서가 큰돈을 받는 건, 비서끼리 연결되는 규약 경쟁에 한국 회사도 한자리 차지했다는 뜻이에요.</p>
+<p class="src">출처: <a href="https://www.koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment" rel="noopener">The Korea Times</a></p>
+</article>
+<article class="card">
+<span class="cat">models</span>
+<h2><a href="/c/1568/">ByteDance Seedance 2.6 Flash — 영상 1초에 0.10달러부터인 빠른 등급</a></h2>
+<p class="meta">2026-12-22</p>
+<p>ByteDance 영상 생성 모델 Seedance 2.6의 빠르고 싼 등급 &#x27;Flash&#x27;가 OpenRouter에 올라왔어요. 720p·1080p로 4~30초짜리 영상을 만들고 소리도 함께 넣을 수 있어요.</p>
+<p>처음과 끝 장면을 지정하거나, 사진·영상·소리를 참고 자료로 주고, 만든 영상을 고치고 늘리는 것도 돼요.</p>
+<p>값은 720p 기준 1초에 0.1015달러부터예요. 참고 영상을 넣으면 1초 0.06048달러까지 내려가요. 공식 출시일인지 등록일인지는 분명하지 않아요.</p>
+<p class="why"><b>왜 중요한가:</b> 영상 만들기가 &#x27;한 편에 얼마&#x27;에서 &#x27;1초에 얼마&#x27;로 값이 매겨지는 단계라, 짧은 광고·숏츠 제작비가 빠르게 싸지고 있어요.</p>
+<p class="src">출처: <a href="https://openrouter.ai/bytedance/seedance-2.6-flash" rel="noopener">OpenRouter 등록 페이지</a></p>
+</article>
+<article class="card">
+<span class="cat">papers</span>
+<h2><a href="/c/1569/">SMAT — 지휘자 없이 스스로 팀을 꾸리는 AI 무리, 비용은 43% 싸게</a></h2>
+<p class="meta">2026-12-21</p>
+<p>Microsoft 연구진이 지휘자도 고정 역할도 없는 AI 팀 방식을 내놨어요. 모든 비서가 팀에 합류하고, 쉬고, 나가고, 공유 기억을 관리하는 결정을 똑같이 해요.</p>
+<p>코딩 시험에서는 32개 팀보다 8.9점 높으면서 비용은 43% 쌌어요. 다른 시험에서도 지휘자형·고정형 팀을 같은 비용 이하로 앞섰다고 해요.</p>
+<p>최대 147개 비서가 3시간 만에 수학 도구(SMT 솔버)를 처음부터 만들어 대회 우승작들을 넘었다는 보고도 있어요. 전부 논문 자체 보고예요.</p>
+<p class="why"><b>왜 중요한가:</b> 비서 팀을 사람이 일일이 짜는 대신 스스로 꾸리게 하면, 큰일을 싸게 나눠 맡기는 방식이 달라질 수 있어요.</p>
+<p class="src">출처: <a href="https://arxiv.org/abs/2612.34628" rel="noopener">arXiv 사전논문 (Microsoft Research)</a></p>
+</article>
+<article class="card">
+<span class="cat">papers</span>
+<h2><a href="/c/1570/">&#x27;과거를 클릭하는&#x27; AI — 화면 기록이 비서의 손가락을 옛 위치로 끌어간다</a></h2>
+<p class="meta">2026-12-21</p>
+<p>컴퓨터를 조작하는 AI에게 지나간 화면 기록을 보여 주면, 옮겨 간 버튼의 옛 위치를 클릭하는 실수가 생긴다는 연구예요. 한 모델은 물건 이름은 100개 다 맞혔지만 현재 위치는 2개만 맞혔어요.</p>
+<p>해법은 나누기예요. 기록으로는 &#x27;무엇을&#x27; 누를지 정하고, 지금 화면만으로 &#x27;어디를&#x27; 누를지 정하게 했더니 정확도가 0~16%에서 90~97%로 올랐어요.</p>
+<p>실제 이동 녹화 167개에서도 기록이 정확도를 85%에서 9%로 떨어뜨렸고, 나눈 방식이 81%로 되돌렸어요. 심사 전 사전논문이에요.</p>
+<p class="why"><b>왜 중요한가:</b> 기억을 많이 보여 주는 게 늘 좋은 게 아니라, &#x27;무엇&#x27;과 &#x27;어디&#x27;를 나눠 봐야 한다는 건 비서 설계의 기본이 될 수 있어요.</p>
+<p class="src">출처: <a href="https://arxiv.org/abs/2612.33907" rel="noopener">arXiv 사전논문</a></p>
+</article>
+<article class="card">
+<span class="cat">open</span>
+<h2><a href="/c/1571/">RefineICL-2 — 표만 보여 주면 바로 예측하는 1.6억 개짜리 작은 모델 공개</a></h2>
+<p class="meta">2026-12-22</p>
+<p>inclusionAI가 표 데이터 전용 모델 RefineICL-2를 공개했어요. 몸집은 1.6억 개 부품으로, 큰 언어모델에 비하면 아주 작아요.</p>
+<p>정답이 적힌 예시 표를 보여 주면 새 줄의 답을 바로 예측해요. 따로 가르치는 과정 없이, 시험지를 보며 규칙을 눈치채는 방식이에요.</p>
+<p>라이선스는 MIT에 &#x27;Claude 사용 금지&#x27; 조항이 붙은 MITNC-1.0이에요. 표 예측 순위표에서 2위라는 건 기술 보고서 자체 주장이에요.</p>
+<p class="why"><b>왜 중요한가:</b> 엑셀 표 예측처럼 좁은 일은 작은 전용 모델이 맡는 흐름이라, 비싼 큰 모델을 모든 일에 쓸 필요가 줄어들어요.</p>
+<p class="src">출처: <a href="https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2" rel="noopener">Hugging Face inclusionAI 공식</a></p>
+</article>
+<article class="card">
+<span class="cat">data</span>
+<h2><a href="/c/1572/">LLScenes — 실제 공간을 찍어 만든 편집 가능한 3D 장면 2,000개 데이터셋</a></h2>
+<p class="meta">2026-12-21</p>
+<p>실제 공간 사진에서 다시 세운 3D 장면 데이터셋 LLScenes가 공개됐어요. 첫 공개분은 실외 1,000개와 실내 1,000개예요.</p>
+<p>장면마다 코딩 비서가 여러 각도에서 배치를 어림잡고, 코드로 모양·재질·조명을 만들어요. 원래 사진 각도로 다시 그려 비교하며 고치고, 사람이 전부 검수했어요.</p>
+<p>Blender 파일에 카메라 움직임까지 남아 있어 물건을 따로 고치거나 물리 속성을 붙여 다시 그릴 수 있어요. 배포 위치와 라이선스는 아직 분명하지 않아요.</p>
+<p class="why"><b>왜 중요한가:</b> 사진에서 &#x27;고칠 수 있는 3D 방&#x27;을 만드는 재료가 쌓이면, 게임·인테리어·로봇 훈련용 공간을 싸게 찍어낼 수 있어요.</p>
+<p class="src">출처: <a href="https://arxiv.org/abs/2612.34577" rel="noopener">arXiv 사전논문</a></p>
+</article>
+<footer>AI 트렌드 리포트 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
