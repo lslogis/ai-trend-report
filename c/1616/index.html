@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>덜 정확하게 저장하면, AI가 옛것을 덜 잊는다</title>
+<meta name="description" content="저자들은 AI를 다시 가르칠 때 숫자를 얼마나 정확히 저장하느냐가 옛것을 잊는 정도에 영향을 준다고 보고했어요. 계산 방식이 같아도 float32 대신 bfloat16으로 저장하면 테스트한 모든 전체 SFT 구성에서 망각이 줄었어요.">
+<link rel="canonical" href="https://ai-trend-report.protocolgaia.com/c/1616/">
+<meta name="robots" content="noindex, follow">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">AI 트렌드 리포트</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<article class="card">
+<span class="cat">papers</span>
+<h2>덜 정확하게 저장하면, AI가 옛것을 덜 잊는다</h2>
+<p class="meta">2026-12-23</p>
+<p>저자들은 AI를 다시 가르칠 때 숫자를 얼마나 정확히 저장하느냐가 옛것을 잊는 정도에 영향을 준다고 보고했어요. 계산 방식이 같아도 float32 대신 bfloat16으로 저장하면 테스트한 모든 전체 SFT 구성에서 망각이 줄었어요.</p>
+<p>망각 감소 폭은 평균 최대 16.3점이었고, 새 과제 정확도가 반드시 나빠지지는 않았어요. 작은 변화가 반올림으로 사라지는 것이 원인으로 제시됐어요.</p>
+<p>저자들은 저장 정확도의 효과가 가르치는 방법 선택보다 클 수 있고, 방법 간 우열을 뒤집을 수도 있으며, 학습률도 함께 조정해야 한다고 주장해요.</p>
+<p class="why"><b>왜 중요한가:</b> 공책에 너무 빽빽이 적으면 옛 메모를 지워버리고, 대충 적으면 오히려 남는 것과 비슷해요.</p>
+<p class="src">출처: <a href="https://arxiv.org/abs/2612.39602" rel="noopener">arXiv</a></p>
+</article>
+<p><a href="/e/2026-12-25-morning/">이 회차 전체 보기</a></p>
+<footer>AI 트렌드 리포트 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
